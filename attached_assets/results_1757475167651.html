@@ -1,0 +1,237 @@
+{% extends "base.html" %}
+
+{% block title %}Search Results - Google Scholar Author Research{% endblock %}
+
+{% block content %}
+<div class="container">
+    <!-- Header -->
+    <div class="row mb-4">
+        <div class="col-12">
+            <div class="d-flex justify-content-between align-items-center">
+                <div>
+                    <h2>
+                        <i data-feather="search" class="me-2"></i>
+                        Search Results for "{{ search_term }}"
+                    </h2>
+                    <p class="text-muted mb-0">Found {{ results|length }} author(s)</p>
+                </div>
+                <a href="{{ url_for('index') }}" class="btn btn-secondary">
+                    <i data-feather="arrow-left" class="me-2"></i>
+                    New Search
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Download Files Section -->
+    {% if saved_files %}
+    <div class="row mb-4">
+        <div class="col-12">
+            <div class="card">
+                <div class="card-header">
+                    <h5 class="card-title mb-0">
+                        <i data-feather="download" class="me-2"></i>
+                        Download Data Files
+                    </h5>
+                </div>
+                <div class="card-body">
+                    <div class="row">
+                        {% for file in saved_files %}
+                        <div class="col-md-6 col-lg-4 mb-2">
+                            <a href="{{ url_for('download_file', filename=file.filename) }}" 
+                               class="btn btn-outline-primary w-100 text-start">
+                                <i data-feather="file" class="me-2"></i>
+                                <div>
+                                    <strong>{{ file.author_name }}</strong>
+                                    <br>
+                                    <small class="text-muted">{{ file.article_count }} articles</small>
+                                </div>
+                            </a>
+                        </div>
+                        {% endfor %}
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    {% endif %}
+
+    <!-- Results -->
+    {% for result in results %}
+    <div class="row mb-4">
+        <div class="col-12">
+            <div class="card author-card">
+                <!-- Author Header -->
+                <div class="card-header">
+                    <div class="row align-items-center">
+                        <div class="col-md-8">
+                            <h4 class="mb-1">
+                                <i data-feather="user" class="me-2"></i>
+                                {{ result.author.get('name', 'Unknown Author') }}
+                            </h4>
+                            {% if result.author.get('affiliations') %}
+                            <p class="text-muted mb-0">{{ result.author.affiliations }}</p>
+                            {% endif %}
+                        </div>
+                        <div class="col-md-4 text-md-end">
+                            {% if result.author.get('cited_by', {}).get('table') %}
+                            <div class="d-flex flex-wrap justify-content-md-end gap-2">
+                                {% for stat in result.author.cited_by.table %}
+                                <div class="metric-badge text-center">
+                                    <small class="text-muted d-block">Citations</small>
+                                    <span class="citation-count badge">{{ stat.citations.all if stat.citations.all else '0' }}</span>
+                                </div>
+                                {% if stat.h_index and stat.h_index.all %}
+                                <div class="metric-badge text-center">
+                                    <small class="text-muted d-block">H-Index</small>
+                                    <span class="citation-count badge">{{ stat.h_index.all }}</span>
+                                </div>
+                                {% endif %}
+                                {% if stat.i10_index and stat.i10_index.all %}
+                                <div class="metric-badge text-center">
+                                    <small class="text-muted d-block">i10-Index</small>
+                                    <span class="citation-count badge">{{ stat.i10_index.all }}</span>
+                                </div>
+                                {% endif %}
+                                {% endfor %}
+                            </div>
+                            {% else %}
+                            <div class="metric-badge text-center">
+                                <small class="text-muted d-block">Citation Data</small>
+                                <span class="badge bg-secondary">Loading...</span>
+                            </div>
+                            {% endif %}
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Author Details -->
+                <div class="card-body">
+                    <!-- AI Analysis Section -->
+                    {% if result.ai_analysis %}
+                    <div class="mb-4">
+                        <div class="card ai-analysis-card">
+                            <div class="card-header">
+                                <h6 class="mb-0">
+                                    <i data-feather="cpu" class="me-2"></i>
+                                    AI Research Analysis
+                                </h6>
+                            </div>
+                            <div class="card-body">
+                                <p class="mb-3"><strong>{{ result.ai_analysis.summary }}</strong></p>
+                                <div class="row mt-3">
+                                    <div class="col-md-6">
+                                        <div class="metric-badge">
+                                            <small class="text-muted d-block">Impact Level</small>
+                                            <span class="badge citation-count">{{ result.ai_analysis.impact_score }}</span>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <div class="metric-badge">
+                                            <small class="text-muted d-block">Citation Pattern</small>
+                                            <small>{{ result.ai_analysis.citation_analysis }}</small>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    {% endif %}
+
+                    {% if result.author.get('interests') %}
+                    <div class="mb-3">
+                        <h6>Research Interests:</h6>
+                        <div class="d-flex flex-wrap gap-2">
+                            {% for interest in result.author.interests %}
+                            <span class="badge bg-secondary">{{ interest.title }}</span>
+                            {% endfor %}
+                        </div>
+                    </div>
+                    {% endif %}
+
+                    <!-- Articles Section -->
+                    {% if result.articles %}
+                    <div class="mt-4">
+                        <h6>
+                            <i data-feather="file-text" class="me-2"></i>
+                            Publications ({{ result.articles|length }})
+                        </h6>
+                        
+                        {% for article in result.articles[:10] %}
+                        <div class="article-item mb-3 p-3 bg-light rounded">
+                            <h6 class="mb-2">
+                                {% if article.link %}
+                                <a href="{{ article.link }}" target="_blank" class="text-decoration-none">
+                                    {{ article.title }}
+                                    <i data-feather="external-link" style="width: 16px; height: 16px;"></i>
+                                </a>
+                                {% else %}
+                                {{ article.title }}
+                                {% endif %}
+                            </h6>
+                            
+                            {% if article.authors %}
+                            <p class="text-muted small mb-1">
+                                <i data-feather="users" style="width: 14px; height: 14px;" class="me-1"></i>
+                                {{ article.authors }}
+                            </p>
+                            {% endif %}
+                            
+                            <div class="d-flex flex-wrap gap-3 small text-muted">
+                                {% if article.publication_info %}
+                                <span>
+                                    <i data-feather="book" style="width: 14px; height: 14px;" class="me-1"></i>
+                                    {{ article.publication_info.summary if article.publication_info.summary else article.publication_info }}
+                                </span>
+                                {% endif %}
+                                
+                                {% if article.cited_by %}
+                                <span class="citation-count badge rounded-pill">
+                                    {{ article.cited_by.value }} citations
+                                </span>
+                                {% endif %}
+                            </div>
+                        </div>
+                        {% endfor %}
+                        
+                        {% if result.articles|length > 10 %}
+                        <div class="alert alert-info">
+                            <i data-feather="info" class="me-2"></i>
+                            Showing first 10 of {{ result.articles|length }} publications. Download the JSON file for complete data.
+                        </div>
+                        {% endif %}
+                    </div>
+                    {% else %}
+                    <div class="alert alert-warning">
+                        <i data-feather="alert-triangle" class="me-2"></i>
+                        No publications found for this author.
+                    </div>
+                    {% endif %}
+                </div>
+            </div>
+        </div>
+    </div>
+    {% endfor %}
+
+    {% if not results %}
+    <div class="row">
+        <div class="col-12">
+            <div class="card">
+                <div class="card-body text-center py-5">
+                    <i data-feather="search" style="width: 64px; height: 64px; color: var(--bs-secondary);" class="mb-3"></i>
+                    <h4>No Results Found</h4>
+                    <p class="text-muted">
+                        We couldn't find any authors matching "{{ search_term }}". 
+                        Try searching with a different name or check the spelling.
+                    </p>
+                    <a href="{{ url_for('index') }}" class="btn btn-primary">
+                        <i data-feather="arrow-left" class="me-2"></i>
+                        Try Another Search
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+    {% endif %}
+</div>
+{% endblock %}

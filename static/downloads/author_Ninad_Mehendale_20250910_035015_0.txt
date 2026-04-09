@@ -1,0 +1,194 @@
+================================================================================
+ACADEMIC AUTHOR RESEARCH REPORT
+================================================================================
+
+AUTHOR INFORMATION
+--------------------
+Name: Ninad Mehendale
+Affiliation: Associate Professor
+Research Interests: Embedded systems
+
+COMPREHENSIVE AI RESEARCH ANALYSIS
+========================================
+
+PROFILE SUMMARY
+---------------
+Academic researcher with 2063 total citations and an H-index of 19. Research focuses on Embedded systems. Has published 20 papers with 20 having 10+ citations.
+
+RESEARCH IMPACT ASSESSMENT
+-------------------------
+Impact Level: Established Expert
+
+KEY PUBLICATIONS ANALYSIS
+-------------------------
+Top publications include: Facial emotion recognition using convolutional neu... (424 citations) and Diagnosis of COVID-19 using CT scan images and dee... (391 citations).
+
+CITATION PATTERN ANALYSIS
+------------------------
+Most cited work: 'Facial emotion recognition using convolutional neu...' with 424 citations. Average citations per paper: 103.2.
+
+RESEARCH TRAJECTORY
+------------------
+Academic career spanning 5 years (2019-2024). Recent productivity: 5 publications in last 2 years.
+
+TOP PUBLICATIONS WITH DETAILED ANALYSIS
+---------------------------------------
+1. Facial emotion recognition using convolutional neural networks (FERC)
+   Citations: 424
+   Year: 2020
+   Authors: N Mehendale
+
+2. Diagnosis of COVID-19 using CT scan images and deep learning techniques
+   Citations: 391
+   Year: 2021
+   Authors: V Shah, R Keniya, A Shridharani, M Punjabi, J Shah, N Mehendale
+
+3. Chest X-ray classification using deep learning for automated COVID-19 screening
+   Citations: 145
+   Year: 2021
+   Authors: A Shelke, M Inamdar, V Shah, A Tiwari, A Hussain, T Chafekar, ...
+
+4. Review on electromyography signal acquisition and processing
+   Citations: 131
+   Year: 2020
+   Authors: V Gohel, N Mehendale
+
+5. Real-time face mask identification using facemasknet deep learning network
+   Citations: 117
+   Year: 2020
+   Authors: M Inamdar, N Mehendale
+
+6. Review on lidar technology
+   Citations: 98
+   Year: 2020
+   Authors: N Mehendale, S Neoge
+
+7. A review on sound source localization systems
+   Citations: 96
+   Year: 2022
+   Authors: D Desai, N Mehendale
+
+8. Outbreak prediction of COVID-19 for dense and populated countries using machine learning
+   Citations: 87
+   Year: 2021
+   Authors: A Khakharia, V Shah, S Jain, J Shah, A Tiwari, P Daphal, M Warang, ...
+
+9. Masked-face recognition using deep metric learning and FaceMaskNet-21
+   Citations: 83
+   Year: 2022
+   Authors: R Golwalkar, N Mehendale
+
+10. ECG paper record digitization and diagnosis using deep learning
+   Citations: 82
+   Year: 2021
+   Authors: S Mishra, G Khatwani, R Patil, D Sapariya, V Shah, D Parmar, S Dinesh, ...
+
+PUBLICATIONS
+---------------
+Total Publications: 20
+
+1. Title: Facial emotion recognition using convolutional neural networks (FERC)
+   Authors: N Mehendale
+   Citations: 424
+   Link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QaWB6ckAAAAJ&citation_for_view=QaWB6ckAAAAJ:3fE2CSJIrl8C
+
+2. Title: Diagnosis of COVID-19 using CT scan images and deep learning techniques
+   Authors: V Shah, R Keniya, A Shridharani, M Punjabi, J Shah, N Mehendale
+   Citations: 391
+   Link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QaWB6ckAAAAJ&citation_for_view=QaWB6ckAAAAJ:M3ejUd6NZC8C
+
+3. Title: Chest X-ray classification using deep learning for automated COVID-19 screening
+   Authors: A Shelke, M Inamdar, V Shah, A Tiwari, A Hussain, T Chafekar, ...
+   Citations: 145
+   Link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QaWB6ckAAAAJ&citation_for_view=QaWB6ckAAAAJ:_kc_bZDykSQC
+
+4. Title: Review on electromyography signal acquisition and processing
+   Authors: V Gohel, N Mehendale
+   Citations: 131
+   Link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QaWB6ckAAAAJ&citation_for_view=QaWB6ckAAAAJ:R3hNpaxXUhUC
+
+5. Title: Real-time face mask identification using facemasknet deep learning network
+   Authors: M Inamdar, N Mehendale
+   Citations: 117
+   Link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QaWB6ckAAAAJ&citation_for_view=QaWB6ckAAAAJ:L8Ckcad2t8MC
+
+6. Title: Review on lidar technology
+   Authors: N Mehendale, S Neoge
+   Citations: 98
+   Link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QaWB6ckAAAAJ&citation_for_view=QaWB6ckAAAAJ:ULOm3_A8WrAC
+
+7. Title: A review on sound source localization systems
+   Authors: D Desai, N Mehendale
+   Citations: 96
+   Link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QaWB6ckAAAAJ&citation_for_view=QaWB6ckAAAAJ:maZDTaKrznsC
+
+8. Title: Outbreak prediction of COVID-19 for dense and populated countries using machine learning
+   Authors: A Khakharia, V Shah, S Jain, J Shah, A Tiwari, P Daphal, M Warang, ...
+   Citations: 87
+   Link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QaWB6ckAAAAJ&citation_for_view=QaWB6ckAAAAJ:HDshCWvjkbEC
+
+9. Title: Masked-face recognition using deep metric learning and FaceMaskNet-21
+   Authors: R Golwalkar, N Mehendale
+   Citations: 83
+   Link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QaWB6ckAAAAJ&citation_for_view=QaWB6ckAAAAJ:_Qo2XoVZTnwC
+
+10. Title: ECG paper record digitization and diagnosis using deep learning
+   Authors: S Mishra, G Khatwani, R Patil, D Sapariya, V Shah, D Parmar, S Dinesh, ...
+   Citations: 82
+   Link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QaWB6ckAAAAJ&citation_for_view=QaWB6ckAAAAJ:isC4tDSrTZIC
+
+11. Title: Intervention of microfluidics in biofuel and bioenergy sectors: Technological considerations and future prospects
+   Authors: R Banerjee, SPJ Kumar, N Mehendale, S Sevda, VK Garlapati
+   Citations: 77
+   Link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QaWB6ckAAAAJ&citation_for_view=QaWB6ckAAAAJ:MXK_kJrjxJIC
+
+12. Title: Disease prediction from various symptoms using machine learning
+   Authors: R Keniya, A Khakharia, V Shah, V Gada, R Manjalkar, T Thaker, ...
+   Citations: 65
+   Link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QaWB6ckAAAAJ&citation_for_view=QaWB6ckAAAAJ:hFOr9nPyWt4C
+
+13. Title: Red blood cell classification using image processing and CNN
+   Authors: MA Parab, ND Mehendale
+   Citations: 55
+   Link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QaWB6ckAAAAJ&citation_for_view=QaWB6ckAAAAJ:KlAtU1dfN6UC
+
+14. Title: Firefighting robot with deep learning and machine vision
+   Authors: A Dhiman, N Shah, P Adhikari, S Kumbhar, IS Dhanjal, N Mehendale
+   Citations: 43
+   Link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QaWB6ckAAAAJ&citation_for_view=QaWB6ckAAAAJ:hMod-77fHWUC
+
+15. Title: Real-time social distancing detector using socialdistancingnet-19 deep learning network
+   Authors: R Keniya, N Mehendale
+   Citations: 42
+   Link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QaWB6ckAAAAJ&citation_for_view=QaWB6ckAAAAJ:ZeXyd9-uunAC
+
+16. Title: Classification of X-ray images into COVID-19, pneumonia, and TB using cGAN and fine-tuned deep transfer learning models
+   Authors: T Mehta, N Mehendale
+   Citations: 33
+   Link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QaWB6ckAAAAJ&citation_for_view=QaWB6ckAAAAJ:YFjsv_pBGBYC
+
+17. Title: Review of sensor-driven assistive device technologies for enhancing navigation for the visually impaired
+   Authors: I Patel, M Kulkarni, N Mehendale
+   Citations: 29
+   Link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QaWB6ckAAAAJ&citation_for_view=QaWB6ckAAAAJ:VOx2b1Wkg3QC
+
+18. Title: A review of smart technologies embedded in shoes
+   Authors: D Gokalgandhi, L Kamdar, N Shah, N Mehendale
+   Citations: 26
+   Link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QaWB6ckAAAAJ&citation_for_view=QaWB6ckAAAAJ:4OULZ7Gr8RgC
+
+19. Title: A nuclear magnetic resonance (NMR) platform for real-time metabolic monitoring of bioprocesses
+   Authors: N Mehendale, F Jenne, C Joshi, S Sharma, SK Masakapalli, ...
+   Citations: 21
+   Link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QaWB6ckAAAAJ&citation_for_view=QaWB6ckAAAAJ:mB3voiENLucC
+
+20. Title: A CNN-based android application for plant leaf classification at remote locations
+   Authors: A Shelke, N Mehendale
+   Citations: 18
+   Link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=QaWB6ckAAAAJ&citation_for_view=QaWB6ckAAAAJ:yD5IFk8b50cC
+
+================================================================================
+Report generated by Google Scholar Research Tool
+Generated on: 2025-09-10 03:50:15
+Powered by AI Analysis
+================================================================================

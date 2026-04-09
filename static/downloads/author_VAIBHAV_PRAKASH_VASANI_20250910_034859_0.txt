@@ -1,0 +1,182 @@
+================================================================================
+ACADEMIC AUTHOR RESEARCH REPORT
+================================================================================
+
+AUTHOR INFORMATION
+--------------------
+Name: VAIBHAV PRAKASH VASANI
+Affiliation: K. J. Somaiya College of Engineering
+Research Interests: NLP, Machine Learning, Data Science, Deep Learning, Quantum Computing
+
+COMPREHENSIVE AI RESEARCH ANALYSIS
+========================================
+
+PROFILE SUMMARY
+---------------
+Academic researcher with 48 total citations and an H-index of 4. Research focuses on NLP, Machine Learning, Data Science. Has published 20 papers with 2 having 10+ citations.
+
+RESEARCH IMPACT ASSESSMENT
+-------------------------
+Impact Level: Early Career
+
+KEY PUBLICATIONS ANALYSIS
+-------------------------
+Top publications include: Classification and performance evaluation using da... (18 citations) and Facial Emotion Recognition: A multi-task approach ... (12 citations).
+
+CITATION PATTERN ANALYSIS
+------------------------
+Most cited work: 'Classification and performance evaluation using da...' with 18 citations. Average citations per paper: 2.4.
+
+RESEARCH TRAJECTORY
+------------------
+Academic career spanning 13 years (2012-2025). Recent productivity: 10 publications in last 2 years.
+
+TOP PUBLICATIONS WITH DETAILED ANALYSIS
+---------------------------------------
+1. Classification and performance evaluation using data mining algorithms
+   Citations: 18
+   Year: 2014
+   Authors: VP Vasani, RD Gawali
+
+2. Facial Emotion Recognition: A multi-task approach using deep learning
+   Citations: 12
+   Year: 2021
+   Authors: A Saroop, P Ghugare, S Mathamsetty, V Vasani
+
+3. Introduction to Emotion Detection and Predictive Psychology in the Age of Technology
+   Citations: 6
+   Year: 2024
+   Authors: VP Vasani, U Chandra, G Sahu, S Boyineni, S Dhamodaran, M Kumbhkar, ...
+
+4. Optical Charater Recognition for electronic invoices using AWS services
+   Citations: 4
+   Year: 2021
+   Authors: SM Patel, SS Pai, MB Jain, VP Vasani
+
+5. Transformer Models for Enhanced Natural Language Processing in Medical Records Management
+   Citations: 2
+   Year: 2025
+   Authors: VP Vasani, SC Pawar, S P., S Ahamad, A Sahu, G Talele
+
+6. Qubits and Sentiments: Unveiling New Perspectives in Hindi Textual Data
+   Citations: 2
+   Year: 2024
+   Authors: VP Vasani, A Ambhaikar
+
+7. Benchmarking of Deep Learning models on 2D Laminar Flow behind Cylinder
+   Citations: 2
+   Year: 2022
+   Authors: M Musale, V Vasani
+
+8. Bogus user profile detection on matrimonial sites using machine learning approach
+   Citations: 2
+   Year: 2021
+   Authors: V Vasani, T Khanolkar, VS Raman, D Kundu, T Shah
+
+9. Machine Learning-Based Classification of Potato and Sweet Potato in Maharashtra's Agro Climatic Zones
+   Citations: 0
+   Year: 2025
+   Authors: P Vinit, Jayeshbhai, V Vaibhav, Prakash
+
+10. Qubits and Sentiments: Unveiling New Perspectives in Hindi Textual Data
+   Citations: 0
+   Year: 2024
+   Authors: AA Vaibhav Prakash Vasani
+
+PUBLICATIONS
+---------------
+Total Publications: 20
+
+1. Title: Classification and performance evaluation using data mining algorithms
+   Authors: VP Vasani, RD Gawali
+   Citations: 18
+   Link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ssU-uBEAAAAJ&citation_for_view=ssU-uBEAAAAJ:u5HHmVD_uO8C
+
+2. Title: Facial Emotion Recognition: A multi-task approach using deep learning
+   Authors: A Saroop, P Ghugare, S Mathamsetty, V Vasani
+   Citations: 12
+   Link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ssU-uBEAAAAJ&citation_for_view=ssU-uBEAAAAJ:d1gkVwhDpl0C
+
+3. Title: Introduction to Emotion Detection and Predictive Psychology in the Age of Technology
+   Authors: VP Vasani, U Chandra, G Sahu, S Boyineni, S Dhamodaran, M Kumbhkar, ...
+   Citations: 6
+   Link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ssU-uBEAAAAJ&citation_for_view=ssU-uBEAAAAJ:IjCSPb-OGe4C
+
+4. Title: Optical Charater Recognition for electronic invoices using AWS services
+   Authors: SM Patel, SS Pai, MB Jain, VP Vasani
+   Citations: 4
+   Link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ssU-uBEAAAAJ&citation_for_view=ssU-uBEAAAAJ:u-x6o8ySG0sC
+
+5. Title: Transformer Models for Enhanced Natural Language Processing in Medical Records Management
+   Authors: VP Vasani, SC Pawar, S P., S Ahamad, A Sahu, G Talele
+   Citations: 2
+   Link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ssU-uBEAAAAJ&citation_for_view=ssU-uBEAAAAJ:Y0pCki6q_DkC
+
+6. Title: Qubits and Sentiments: Unveiling New Perspectives in Hindi Textual Data
+   Authors: VP Vasani, A Ambhaikar
+   Citations: 2
+   Link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ssU-uBEAAAAJ&citation_for_view=ssU-uBEAAAAJ:UebtZRa9Y70C
+
+7. Title: Benchmarking of Deep Learning models on 2D Laminar Flow behind Cylinder
+   Authors: M Musale, V Vasani
+   Citations: 2
+   Link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ssU-uBEAAAAJ&citation_for_view=ssU-uBEAAAAJ:9yKSN-GCB0IC
+
+8. Title: Bogus user profile detection on matrimonial sites using machine learning approach
+   Authors: V Vasani, T Khanolkar, VS Raman, D Kundu, T Shah
+   Citations: 2
+   Link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ssU-uBEAAAAJ&citation_for_view=ssU-uBEAAAAJ:2osOgNQ5qMEC
+
+9. Title: Machine Learning-Based Classification of Potato and Sweet Potato in Maharashtra's Agro Climatic Zones
+   Authors: P Vinit, Jayeshbhai, V Vaibhav, Prakash
+   Link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ssU-uBEAAAAJ&citation_for_view=ssU-uBEAAAAJ:hqOjcs7Dif8C
+
+10. Title: Qubits and Sentiments: Unveiling New Perspectives in Hindi Textual Data
+   Authors: AA Vaibhav Prakash Vasani
+   Link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ssU-uBEAAAAJ&citation_for_view=ssU-uBEAAAAJ:Tyk-4Ss8FVUC
+
+11. Title: IoT Technologies
+   Authors: VP Vasani", M Kambli"
+   Link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ssU-uBEAAAAJ&citation_for_view=ssU-uBEAAAAJ:roLk4NBRz8UC
+
+12. Title: Quantum Intelligence and NLP for Personalized Sentiment Analysis: Integrating User Profiles for Enhanced Accuracy in 5G-Enabled Communication Environments
+   Authors: VP Vasani, A Ambhaikar
+   Link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ssU-uBEAAAAJ&citation_for_view=ssU-uBEAAAAJ:KlAtU1dfN6UC
+
+13. Title: Intruder Detection Recognition Alert System for Fencing Defence using Image Processing Techniques
+   Authors: VV Karan Sanghvi, Vivaash Jain, Parsh Jain
+   Link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ssU-uBEAAAAJ&citation_for_view=ssU-uBEAAAAJ:zYLM7Y9cAGgC
+
+14. Title: A review based on sentimental analysis for Hindi language
+   Authors: AA Vaibhav Prakash Vasani
+   Link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ssU-uBEAAAAJ&citation_for_view=ssU-uBEAAAAJ:YsMSGLbcyi4C
+
+15. Title: Modernized IOT
+   Authors: VP Vasani", S Rathod"
+   Link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ssU-uBEAAAAJ&citation_for_view=ssU-uBEAAAAJ:LkGwnXOMwfcC
+
+16. Title: Advance Database Management System
+   Authors: M Mahesh, V Vaibhav, Prakash
+   Link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ssU-uBEAAAAJ&citation_for_view=ssU-uBEAAAAJ:Se3iqnhoufwC
+
+17. Title: VIRA - Virtual Assistant Integrated Business Process Management System for Virtual Assistants
+   Authors: VPV Dale Alphonso, Sandhya Pachupate, Shaivi Ganatra, Swapnil Pawar
+   Link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ssU-uBEAAAAJ&citation_for_view=ssU-uBEAAAAJ:eQOLeE2rZwMC
+
+18. Title: Comparative Study of Various Clustering Algorithms and Sentiment Analysis Methodologies
+   Authors: S Nishi, P Neil, J Kshitij, B Theres, V Vasani
+   Link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ssU-uBEAAAAJ&citation_for_view=ssU-uBEAAAAJ:qjMakFHDy7sC
+
+19. Title: A Survey on Educational Data Mining
+   Authors: RDG Vaibhav P. Vasani
+   Link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ssU-uBEAAAAJ&citation_for_view=ssU-uBEAAAAJ:_FxGoFyzp5QC
+
+20. Title: Placement Prediction of students using Association Rule
+   Authors: VP Vasani, Rajendra D. Gawali
+   Link: https://scholar.google.com/citations?view_op=view_citation&hl=en&user=ssU-uBEAAAAJ&citation_for_view=ssU-uBEAAAAJ:WF5omc3nYNoC
+
+================================================================================
+Report generated by Google Scholar Research Tool
+Generated on: 2025-09-10 03:48:59
+Powered by AI Analysis
+================================================================================

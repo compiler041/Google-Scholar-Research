@@ -1,0 +1,2 @@
+# This file ensures the downloads directory exists for storing generated research reports
+# The directory is used by the Flask application to save TXT files containing author research data

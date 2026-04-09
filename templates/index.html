@@ -1,0 +1,136 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="container">
+    <!-- Hero Section -->
+    <div class="row justify-content-center mb-5">
+        <div class="col-lg-8 text-center">
+            <h1 class="display-4 mb-3">
+                <i data-feather="book-open" class="me-3"></i>
+                Google Scholar Research
+            </h1>
+            <p class="lead text-muted">
+                Search for academic authors and explore their publications with AI-powered analysis of research impact and citation patterns.
+            </p>
+        </div>
+    </div>
+
+    <!-- Search Form -->
+    <div class="row justify-content-center">
+        <div class="col-lg-6">
+            <div class="card shadow search-container mx-auto">
+                <div class="card-header">
+                    <h5 class="card-title mb-0">
+                        <i data-feather="user" class="me-2"></i>
+                        Author Search
+                    </h5>
+                </div>
+                <div class="card-body">
+                    <form method="POST" action="{{ url_for('search') }}">
+                        <div class="mb-3">
+                            <label for="author_name" class="form-label">Author Name</label>
+                            <input type="text" 
+                                   class="form-control form-control-lg" 
+                                   id="author_name" 
+                                   name="author_name" 
+                                   placeholder="e.g., John Smith, Marie Curie" 
+                                   required 
+                                   autocomplete="off">
+                            <div class="form-text">
+                                Enter the full name of the academic author you want to research.
+                            </div>
+                        </div>
+                        <div class="mb-3">
+                            <label for="institute" class="form-label">Institute/University <span class="text-muted">(Optional)</span></label>
+                            <input type="text" 
+                                   class="form-control" 
+                                   id="institute" 
+                                   name="institute" 
+                                   placeholder="e.g., MIT, Stanford University, Oxford" 
+                                   autocomplete="off">
+                            <div class="form-text">
+                                Add institute name to narrow down search results (optional).
+                            </div>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-lg w-100">
+                            <i data-feather="search" class="me-2"></i>
+                            Search Authors
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Features Section -->
+    <div class="row mt-5">
+        <div class="col-lg-4 mb-4">
+            <div class="card h-100 feature-card">
+                <div class="card-body text-center">
+                    <i data-feather="users" class="mb-3" style="width: 48px; height: 48px; color: var(--bs-primary);"></i>
+                    <h5 class="card-title">Author Profiles</h5>
+                    <p class="card-text text-muted">
+                        Find detailed author profiles including affiliations, research interests, and h-index.
+                    </p>
+                </div>
+            </div>
+        </div>
+        <div class="col-lg-4 mb-4">
+            <div class="card h-100 feature-card">
+                <div class="card-body text-center">
+                    <i data-feather="file-text" class="mb-3" style="width: 48px; height: 48px; color: var(--bs-success);"></i>
+                    <h5 class="card-title">Publications</h5>
+                    <p class="card-text text-muted">
+                        Access comprehensive lists of publications with citation counts and publication years.
+                    </p>
+                </div>
+            </div>
+        </div>
+        <div class="col-lg-4 mb-4">
+            <div class="card h-100 feature-card">
+                <div class="card-body text-center">
+                    <i data-feather="download" class="mb-3" style="width: 48px; height: 48px; color: var(--bs-info);"></i>
+                    <h5 class="card-title">Export Data</h5>
+                    <p class="card-text text-muted">
+                        Download research data in TXT format with detailed reports including citations and AI analysis.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- AI Features Section -->
+    <div class="row mt-3">
+        <div class="col-lg-12 mb-4">
+            <div class="card ai-analysis-card feature-card">
+                <div class="card-body text-center">
+                    <i data-feather="cpu" class="mb-3" style="width: 48px; height: 48px; color: var(--bs-primary);"></i>
+                    <h5 class="card-title">AI-Powered Analysis</h5>
+                    <p class="card-text text-muted">
+                        Get intelligent summaries of research profiles, impact assessments, and citation pattern analysis powered by advanced AI.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- API Information -->
+    <div class="row mt-5">
+        <div class="col-12">
+            <div class="card bg-secondary">
+                <div class="card-body">
+                    <h6 class="card-title">
+                        <i data-feather="info" class="me-2"></i>
+                        Data Sources
+                    </h6>
+                    <p class="card-text mb-0">
+                        This application uses <strong>ScrapingDog API</strong> for initial author discovery and 
+                        <strong>SerpAPI</strong> for detailed Google Scholar data retrieval. All data is sourced 
+                        directly from Google Scholar.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
